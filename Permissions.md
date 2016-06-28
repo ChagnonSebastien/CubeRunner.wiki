@@ -5,8 +5,14 @@
 * [Permissions](#permissions)
 
 <a name="recommended"/>
-### Recommended [(Top)](#top
+### Recommended [(Top)](#top)
 
+**For players:**
+
+* cuberunner.player.*​
+
+**For admins:**
+* cuberunner.admin.*​
 
 <a name="permissions"/>
 ### Permissions [(Top)](#top)
