@@ -19,7 +19,7 @@ Here is the link to the spigot page : https://www.spigotmc.org/resources/cuberun
 ## Documentation
 * [Plugin Configuration](https://github.com/PoutineQc/CubeRunner/wiki/Plugin-Configuration)
 * [Permissions](https://github.com/PoutineQc/CubeRunner/wiki/Permissions)
-* Commands
+* [Commands](https://github.com/PoutineQc/CubeRunner/wiki/Commands)
 * Arena Setup
 * Troubleshooting and FAQ
 * CubeRunner Source Code
