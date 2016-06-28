@@ -19,9 +19,15 @@ Here is the link to the spigot page : https://www.spigotmc.org/resources/cuberun
 ## Documentation
 
 Plugin Configuration
+
 Basic Permissions Setup
+
 Advanced Permissions Setup
+
 Commands
+
 Arena Setup
+
 Troubleshooting and FAQ
+
 CubeRunner Source Code
