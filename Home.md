@@ -17,7 +17,7 @@ Here is the link to the spigot page : https://www.spigotmc.org/resources/cuberun
 [Spanish tutorial](https://www.youtube.com/watch?v=_ZRtAIqHSW0) - Thanks to Maximiliano for the video!
 
 ## Documentation
-* [Plugin Configuration](#../Plugin_Configuration)
+* [Plugin Configuration](/../Plugin-Configuration)
 * Basic Permissions Setup
 * Advanced Permissions Setup
 * Commands
