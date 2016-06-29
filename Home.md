@@ -22,4 +22,4 @@ Here is the link to the spigot page : https://www.spigotmc.org/resources/cuberun
 * [Commands](https://github.com/PoutineQc/CubeRunner/wiki/Commands)
 * Arena Setup
 * Troubleshooting and FAQ
-* CubeRunner Source Code
+* [CubeRunner Source Code](https://github.com/PoutineQc/CubeRunner)
